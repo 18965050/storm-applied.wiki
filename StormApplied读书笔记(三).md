@@ -6,6 +6,12 @@
 - 调优观察并改进
 
 ##可靠性
+Storm 可靠性表现在如下四个方面:
+- 可靠的数据源及相应可靠的Spout
+- 稳定(*anchored*)的tuple流. 这里指的是tuple tree
+- tuple成功响应或失败通知的Topology
+- 容错的cluster机制
+
 **tuple tree**: storm会对spout产生的tuple以及此tuple经过bolt处理过程,在内部生产tuple tree
 
 storm spout可靠性保证: BaseRichSpout
