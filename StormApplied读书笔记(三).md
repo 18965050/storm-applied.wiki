@@ -1,11 +1,11 @@
-##Topology设计的5个步骤
+## Topology设计的5个步骤
 - 定义问题, 形成一个概念上的解决方案
 - 映射成storm解决方案
 - 实现Topology中的每个部分
 - 组装Topology
 - 调优观察并改进
 
-##可靠性
+## 可靠性
 Storm 可靠性表现在如下四个方面:
 - 可靠的数据源及相应可靠的Spout
 - 稳定(*anchored*)的tuple流. 这里指的是tuple tree
@@ -37,7 +37,7 @@ throw new FailedException()
 outputCollector.fail(tuple)
 ```
 
-###Error
+### Error
 storm error可分为两种:
 - 可重试(*retriable*): 比如socket连接异常等等
 - 不可重试(*nonretriable*): 比如ParseException, 这类错误不需要再execute()方法中抛出FailException或调用fail()方法, 通常的处理手段是日志记录

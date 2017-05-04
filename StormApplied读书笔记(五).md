@@ -1,4 +1,4 @@
-##Storm调优
+## Storm调优
 - 修改worker node的worker process数量
 通过修改配置文件storm.yaml的supervisor.slots.ports配置项, 并重启supervisor来实现
 
@@ -8,7 +8,7 @@
 - 如何了解Topology在哪些worker process上运行
 通过storm ui来了解. storm ui中有spout和bolt的相关视图. 在这些视图中可以知道spout和bolt的运行情况
 
-##Storm内部结构
+## Storm内部结构
 - spout executor并不是我们先前想象的一样,对应一个线程.实际上, 其包含两个线程(主线程,发送线程)和一个tuple队列
 ![spoutexecutor内部结构](attachment/img/5/internal-spout-executor.png)
 

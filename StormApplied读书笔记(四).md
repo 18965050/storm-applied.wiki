@@ -1,4 +1,4 @@
-##Storm Cluster
+## Storm Cluster
 Storm Cluster由两部分节点组成:
 - Master Node(*Nimbus*): 只有一个
 - Worker Node(*Supervisor*): 一个或多个
@@ -11,7 +11,7 @@ Storm Cluster由两部分节点组成:
 Worker Node内部结构:
 ![storm-worker-node](attachment/img/4/storm-worker-node.png)
 
-##运行Cluster
+## 运行Cluster
 - storm脚本使用python编写的, 确保安装python2.7+版本
 - 启动ZooKeeper
 - 修改storm配置文件: $STORM_HOME/conf/storm.yaml:
@@ -51,7 +51,7 @@ bin/storm jar <path-to-topology-jar> <topology-main-class>
 ```
 在cluster中部署Topology
 
-##Storm 配置文件
+## Storm 配置文件
 storm配置文件storm.yaml说明如下:
 ![storm配置文件说明](attachment/img/4/storm-config-file.png)
 

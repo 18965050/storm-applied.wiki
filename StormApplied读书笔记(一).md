@@ -4,7 +4,7 @@
 
 -----
 
-##什么是大数据
+## 什么是大数据
 大数据的四个特性:
 - 容量(Volumn)
 - 速度(Velocity)
@@ -21,7 +21,7 @@
 - 流处理(Stream Processing): 采集时间实时处理. 其特点是数据向处理靠拢(这是由于要处理的数据是未知的)
 - 小批次的流处理(Micro-Batch Stream Processing)
 
-##什么是Storm
+## 什么是Storm
 > Storm是一个分布式, 实时的流处理计算框架
 
 storm于其他工具的比较:
